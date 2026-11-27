@@ -1,0 +1,344 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #333;
+}
+
+/* Navbar */
+header {
+  background: #142850;
+  padding: 20px 8%;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h2 {
+  color: white;
+}
+
+.navbar ul {
+  display: flex;
+  list-style: none;
+  gap: 25px;
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a:hover {
+  color: #00a8cc;
+}
+
+/* Hero */
+.hero {
+  min-height: 450px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  padding: 60px 8%;
+  background: #dbeafe;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 70px;
+  min-height: 80vh;
+  padding: 40px 8%;
+}
+
+.hero-text {
+  max-width: 500px;
+  text-align: left;
+}
+
+.hero-text h1 {
+  font-size: 36px;
+  margin-bottom: 12px;
+}
+
+.hero-text h3 {
+  font-size: 21px;
+  margin-bottom: 10px;
+}
+
+.hero-text p {
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+.hero-image img {
+  width: 320px;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+[] .hero-text h1 {
+  font-size: 42px;
+  color: #142850;
+  margin: 10px 0;
+}
+
+.hero-text h2 {
+  color: #0077b6;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.hero-image img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 6px solid white;
+}
+
+.btn {
+  display: inline-block;
+  background: #142850;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 8px;
+  text-decoration: none;
+}
+
+/* Section */
+.section {
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.section h2 {
+  color: #142850;
+  margin-bottom: 30px;
+}
+
+.card {
+  background: white;
+  padding: 30px;
+  border-radius: 12px;
+  max-width: 700px;
+  margin: auto;
+  text-align: left;
+  box-shadow: 0 4px 15px #00000010;
+}
+
+.card p {
+  margin-bottom: 15px;
+  line-height: 1.6;
+}
+
+.card h3 {
+  color: #0077b6;
+  margin: 15px 0 8px;
+}
+
+/* Skills */
+.skills {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.skill-card {
+  background: white;
+  color: #142850;
+  padding: 25px 40px;
+  border-radius: 10px;
+  font-weight: bold;
+  box-shadow: 0 4px 12px #00000010;
+}
+
+.skill-card:hover {
+  background: #142850;
+  color: white;
+  transform: translateY(-5px);
+  transition: 0.3s;
+}
+
+/* Footer */
+footer {
+  background: #142850;
+  color: white;
+  text-align: center;
+  padding: 25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+
+  .hero {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .hero-text h1 {
+    font-size: 32px;
+  }
+
+  .hero-image img {
+    width: 200px;
+    height: 200px;
+  }
+
+  .section {
+    padding: 40px 5%;
+  }
+}
+
+/* HOME FOTO PROFIL */
+
+.hero-container {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+.hero-content {
+  flex: 1;
+  max-width: 600px;
+}
+
+.hero-image {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero-image img {
+  width: 330px;
+  height: 400px;
+  object-fit: cover;
+  border-radius: 180px 180px 25px 25px;
+  border: 8px solid #fffefa;
+  box-shadow: 0 10px 35px rgba(90, 70, 50, 0.12);
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+  .hero-container {
+    flex-direction: column-reverse;
+    text-align: center;
+    gap: 35px;
+  }
+
+  .hero-image img {
+    width: 230px;
+    height: 280px;
+  }
+
+  .hero-content {
+    max-width: 100%;
+  }
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+footer {
+  margin-top: auto;
+  width: 100%;
+}
+
+.hero {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+  min-height: 80vh;
+  padding: 30px;
+}
+
+.hero-text {
+  text-align: left;
+  max-width: 450px;
+}
+
+.hero-image img {
+  width: 250px;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+/* Bagian Tentang Saya */
+.about-section {
+  max-width: 1000px;
+  margin: 70px auto;
+  padding: 40px;
+  background-color: #f8f9fc;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Tulisan ABOUT ME */
+.about-section .subtitle {
+  color: #6574a5;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+/* Judul Tentang Saya */
+.about-section h1 {
+  font-size: 38px;
+  color: #263653;
+  margin: 15px 0;
+}
+
+/* Isi paragraf */
+.about-section p {
+  font-size: 19px;
+  line-height: 1.9;
+  color: #555;
+  text-align: justify;
+}
+
+/* Judul tambahan */
+.about-section h2 {
+  font-size: 25px;
+  color: #263653;
+  margin-top: 30px;
+}
